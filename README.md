@@ -20,8 +20,7 @@ COINGECKO_API_KEY=YOUR_COINGECKO_DEMO_API_KEY
 ```
 
 The script loads this file automatically, regardless of the directory you run
-it from. Existing environment variables take precedence. `.env` is excluded
-from Git; do not commit your API key.
+it from. Existing environment variables take precedence.
 
 ## Usage
 
